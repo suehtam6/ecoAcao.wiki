@@ -39,6 +39,11 @@
 
 ---
 
+## Gerente de Projeto
+* Matheus Lucas (<a target="blank" href="https://github.com/suehtam6">suehtam6</a>)
+
+---
+
 ## Patrocinador
 Direção
 
@@ -78,4 +83,11 @@ Direção
 | <center>Item</center> | <center>Componentes</center> | <center>Descrição</center> |
 | :--: | :--------- | :-------- |
 | Documentação |1. Documento de Arquitetura<br> 2. Documentos diversos |  1. Arquitetura que foi desenvolvido o software<br> 2. Documentos que auxiliarão no entendimento por parte do público externo no projeto |
+
+---
+
+## Fluxo de Caixa do Projeto
+* Custo do projeto: R$10.000
+
+
 
