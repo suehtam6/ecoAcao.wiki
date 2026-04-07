@@ -40,6 +40,7 @@ Direção
 ## Escopo técnico
 * Desenvolvimento do projeto utilizando a linguagem *JAVA*.
 * Implementação de um *Banco de Dados*.
+* Controle de versão: Git/GitHub
 
 ## Stakeholders
 * Alunos
