@@ -32,7 +32,10 @@
 ---
 
 ## Objetivo
-Implementar um sistema para ensinar e incentivar o Ecossistema para os alunos.
+- Sistema para conexão e gestão de voluntariado sustentável para os alunos;
+- Lógica de cálculo para mensurar os Créditos Verdes
+- Funcionalidade baseada no conhecimento da turma em projetos (ex: calculadora de IMC)
+- Persistência e segurança dos dados
 
 ## Patrocinador
 Direção
