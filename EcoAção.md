@@ -33,22 +33,22 @@
 
 ## Objetivo
 - Sistema para conexão e gestão de voluntariado sustentável para os alunos;
-- Lógica de cálculo para mensurar os Créditos Verdes
-- Funcionalidade baseada no conhecimento da turma em projetos (ex: calculadora de IMC)
-- Persistência e segurança dos dados
+- Lógica de cálculo para mensurar os Créditos Verdes;
+- Funcionalidade baseada no conhecimento da turma em projetos (ex: calculadora de IMC);
+- Persistência e segurança dos dados.
 
 ## Patrocinador
 Direção
 
 ## Escopo técnico
-* Desenvolvimento do projeto utilizando a linguagem *JAVA*.
-* Implementação de um *Banco de Dados*.
-* Controle de versão: Git/GitHub
+* Desenvolvimento do projeto utilizando a linguagem *JAVA*;
+* Implementação de um *Banco de Dados*;
+* Controle de versão: Git/GitHub.
 
 ## Stakeholders
-* Alunos
-* Professores
-* Direção
+* Alunos;
+* Professores;
+* Direção;
 
 ## Riscos
 ### Risco Técnico
