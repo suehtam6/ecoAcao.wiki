@@ -37,18 +37,26 @@
 - Funcionalidade baseada no conhecimento da turma em projetos (ex: calculadora de IMC);
 - Persistência e segurança dos dados.
 
+---
+
 ## Patrocinador
 Direção
+
+---
 
 ## Escopo técnico
 * Desenvolvimento do projeto utilizando a linguagem *JAVA*;
 * Implementação de um *Banco de Dados*;
 * Controle de versão: Git/GitHub.
 
+---
+
 ## Stakeholders
 * Alunos;
 * Professores;
 * Direção;
+
+---
 
 ## Riscos
 ### Risco Técnico
@@ -62,6 +70,8 @@ Direção
 ### Risco de Recursos
 * Pode ocorrer algumas mudanças na equipe ao longo do tempo.
 * Plano B: Ter algum desenvolvedor full-stack sempre disponível, para caso seja necessário.
+
+---
 
 ## Entregáveis
 
